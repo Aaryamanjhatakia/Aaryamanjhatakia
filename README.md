@@ -4,15 +4,13 @@
     <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=600&height=70&duration=2000&lines=Hey!+👋;+I'm+Aaryaman+Jhatakia!;" />
 </h1>
 
-<h3 align="center">Full Stack Developer | Computer Science Graduate</h3>
+<h3 align="center">Software Engineer | Computer Science Graduate</h3>
 
 <br/>
 
 <div align="center">
 
-🔭 Currently building and exploring **Java Backend Applications**
-
-🌱 Currently learning **Spring Boot and System Design**
+Figuring things out, one commit at a time.
 
 
 </div>
